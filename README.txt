@@ -9,7 +9,7 @@ sections could fail together with CORS/proxy errors.
 WINDOWS QUICK START
 -------------------
 1. Install Node.js 18 or newer: https://nodejs.org/
-2. Open the  ai-times-newspaper folder in File Explorer.
+2.  Extract Zip file and open the  ai-times-newspaper-main folder in File Explorer.
 3. Click the address bar, type cmd, and press Enter.
 4. In Command Prompt, run: node -v (requires Node.js 18 or newer).
 5. Then run: node server.js
