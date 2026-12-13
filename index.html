@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4efe5"><title>AI Times — Daily AI Newspaper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="paper">
+  <header class="masthead">
+    <div class="topline"><span>THE DAILY NEWSPAPER FOR ARTIFICIAL INTELLIGENCE</span><span id="edition-date"></span></div>
+    <div class="brand-row"><div class="brand-mark">AI</div><div class="brand"><h1>AI TIMES</h1><p>THE WORLD OF AI, REPORTED DAILY</p></div><div class="edition-box"><b>TECHNOLOGY</b><span>GLOBAL EDITION</span></div></div>
+    <nav class="ticker">
+      <button class="category active" data-category="All">ALL NEWS</button>
+      <button class="category" data-category="OpenAI">OPENAI</button>
+      <button class="category" data-category="Anthropic">ANTHROPIC</button>
+      <button class="category" data-category="Google">GOOGLE AI</button>
+      <button class="category" data-category="AI Industry">AI INDUSTRY</button>
+      <button class="category" data-category="Research">RESEARCH</button>
+    </nav>
+  </header>
+  <section class="utility-bar">
+    <div><i class="live-dot"></i><b>DAILY AI BULLETIN</b><span id="last-updated">Connecting to news server…</span></div>
+    <div class="utility-actions"><label class="search-wrap">⌕ <input id="search" type="search" placeholder="Search headlines…"></label><button id="refresh">↻ Refresh</button></div>
+  </section>
+  <div id="status" class="status">Collecting the latest AI reports…</div>
+  <main><section id="newspaper" class="news-grid" aria-live="polite"></section><section id="empty-state" class="empty-state" hidden><h2>No matching reports found</h2><p>Try another search or choose a different section.</p></section></main>
+  <footer class="footer"><div class="footer-brand">AI TIMES</div><p>AI news from linked publishers. Select “Read full report” to visit the original article.</p><p class="footer-note">News refreshes when you open the page, every 15 minutes while it remains open, or when you press Refresh. The local news server fetches RSS feeds outside the browser.</p></footer>
+</div>
+<script src="app.js"></script>
+</body></html>

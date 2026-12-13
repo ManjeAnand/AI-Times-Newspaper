@@ -1,0 +1,12 @@
+AI TIMES — SAFE MANUAL START
+
+1. Install Node.js 18 or newer from https://nodejs.org/ if needed.
+2. Open this folder in File Explorer.
+3. Click the address bar, type cmd, press Enter.
+4. Run: node -v
+5. Run: node server.js
+6. Keep the terminal open and visit http://127.0.0.1:3000/
+
+No administrator rights or Smart App Control changes are required for this
+manual launch. If Windows blocks node.exe itself, stop and use the official
+Node.js installer; do not disable Smart App Control.
